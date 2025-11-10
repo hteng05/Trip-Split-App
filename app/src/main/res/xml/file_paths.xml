@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+<!--    &lt;!&ndash; External files path for images &ndash;&gt;-->
+<!--    <external-files-path-->
+<!--        name="my_images"-->
+<!--        path="Pictures" />-->
+
+<!--    &lt;!&ndash; External path for general files &ndash;&gt;-->
+<!--    <external-path-->
+<!--        name="external_files"-->
+<!--        path="." />-->
+
+<!--    &lt;!&ndash; Cache path for temporary files &ndash;&gt;-->
+<!--    <cache-path-->
+<!--        name="cache"-->
+<!--        path="." />-->
+
+    <external-files-path
+        name="receipt_images"
+        path="/" />
+</paths>

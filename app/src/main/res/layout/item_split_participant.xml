@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical">
+
+    <CheckBox
+        android:id="@+id/checkbox_participant"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Person Name"
+        android:textSize="16sp" />
+
+    <!-- Amount display for equal split -->
+    <TextView
+        android:id="@+id/text_split_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="₫0"
+        android:textSize="16sp"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:paddingStart="16dp"
+        android:paddingEnd="0dp" />
+
+    <!-- Amount input for custom split -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/text_input_custom_amount"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/amount"
+        android:visibility="gone"
+        app:prefixText="₫"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_custom_amount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

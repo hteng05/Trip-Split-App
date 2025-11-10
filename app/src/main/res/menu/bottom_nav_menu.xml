@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/home" />
+
+    <!-- Empty placeholder for center FAB -->
+    <item
+        android:id="@+id/navigation_placeholder"
+        android:enabled="false"
+        android:title="" />
+
+    <item
+        android:id="@+id/navigation_money"
+        android:icon="@drawable/ic_money"
+        android:title="@string/money" />
+</menu>
